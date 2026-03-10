@@ -1,0 +1,5 @@
+.env
+venv
+temp/answer/*
+temp/inputGenerator/*
+temp/testcase/*
